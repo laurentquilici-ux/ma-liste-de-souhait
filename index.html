@@ -43,6 +43,7 @@ section h2{text-transform:uppercase;letter-spacing:.06em;font-size:14px}
 #bgfx .wm{position:absolute;right:-4%;bottom:-6%;width:62vmin;height:62vmin;opacity:.10;pointer-events:none}
 [data-theme="light"] #bgfx .wm{opacity:.07;filter:grayscale(.3)}
 .hero h1{font-size:clamp(20px,5vw,30px);letter-spacing:.02em}
+.hero svg.logo{width:38px;height:38px;vertical-align:-9px;margin-right:10px;border-radius:9px;box-shadow:0 2px 8px rgba(0,0,0,.35);flex:none}
 .hero .jp{color:#dbeafe;font-size:13px;margin-top:4px}
 .hero .chip{display:inline-block;margin-top:12px;font-size:13px;font-weight:600;background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:6px 12px}
 .hero .top{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
@@ -162,7 +163,7 @@ footer b{color:var(--blue)}
 (function () {
 "use strict";
 
-var VERSION = "2.1.0";
+var VERSION = "2.2.0";
 var LS_KEY = "ma-liste-de-souhait-v2";
 var ROOT = document.getElementById("root");
 
@@ -667,7 +668,7 @@ function render() {
   var h = [];
   /* Hero */
   h.push('<header class="hero"><div class="top"><div>');
-  h.push('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#0A0F1E"/><circle cx="256" cy="216" r="168" fill="#D61F2C"/><path d="M152 200 L128 84 L218 146 Z" fill="#fff"/><path d="M360 200 L384 84 L294 146 Z" fill="#fff"/><path d="M140 206 Q140 316 256 330 Q372 316 372 206 Q256 144 140 206 Z" fill="#fff"/><path d="M198 216 q26 30 62 18" stroke="#D61F2C" stroke-width="18" fill="none" stroke-linecap="round"/><path d="M314 216 q-26 30 -62 18" stroke="#D61F2C" stroke-width="18" fill="none" stroke-linecap="round"/><circle cx="256" cy="280" r="13" fill="#D61F2C"/><path d="M256 293 q10 10 20 0" stroke="#D61F2C" stroke-width="10" fill="none" stroke-linecap="round"/><rect x="192" y="356" width="128" height="92" rx="14" fill="#fff"/><rect x="244" y="356" width="24" height="92" fill="#D61F2C"/><path d="M256 340c-22-4-40 6-42 20 16 6 34 2 42-20zm0 0c22-4 40 6 42 20-16 6-34 2-42-20z" fill="#fff"/></svg>');
+  h.push('<svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#0A0F1E"/><circle cx="256" cy="216" r="168" fill="#D61F2C"/><path d="M152 200 L128 84 L218 146 Z" fill="#fff"/><path d="M360 200 L384 84 L294 146 Z" fill="#fff"/><path d="M140 206 Q140 316 256 330 Q372 316 372 206 Q256 144 140 206 Z" fill="#fff"/><path d="M198 216 q26 30 62 18" stroke="#D61F2C" stroke-width="18" fill="none" stroke-linecap="round"/><path d="M314 216 q-26 30 -62 18" stroke="#D61F2C" stroke-width="18" fill="none" stroke-linecap="round"/><circle cx="256" cy="280" r="13" fill="#D61F2C"/><path d="M256 293 q10 10 20 0" stroke="#D61F2C" stroke-width="10" fill="none" stroke-linecap="round"/><rect x="192" y="356" width="128" height="92" rx="14" fill="#fff"/><rect x="244" y="356" width="24" height="92" fill="#D61F2C"/><path d="M256 340c-22-4-40 6-42 20 16 6 34 2 42-20zm0 0c22-4 40 6 42 20-16 6-34 2-42-20z" fill="#fff"/></svg>');
   h.push('<h1 style="display:inline">Ma liste de souhait</h1>');
   h.push('<p class="jp">ウィッシュリスト · おねがい ✨</p>');
   if (l) {
